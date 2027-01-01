@@ -1,0 +1,196 @@
+
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background-color: #172b4d;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.search input {
+    padding: 10px;
+    width: 250px;
+}
+
+.search button {
+    padding: 10px;
+    background-color: orange;
+    border: none;
+}
+
+.header-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+nav {
+    background-color: #263e63;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+   
+    margin: 20px;
+}
+
+
+.banner {
+    background-color: #dceaff;
+    text-align: center;
+    padding: 60px;
+}
+
+.banner h1 {
+    margin-bottom: 15px;
+}
+
+.banner p {
+    margin: 15px;
+}
+
+.banner {
+    background-image: url("banner.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 650px;
+    width:100%;
+    padding: 0;
+}
+
+.shop-btn {
+    display: inline-block;
+    background-color: #172b4d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+
+.section-title {
+    text-align: center;
+    margin: 30px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category {
+    background-color: white;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+}
+
+.category img {
+    width: 100%;
+    height: 130px;
+}
+
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 170px;
+}
+
+.product p {
+    margin: 10px;
+}
+
+.price {
+    color: green;
+}
+
+.product button {
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+
+.offer {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+.offer p {
+    margin: 15px;
+}
+
+.offer a {
+    color: black;
+    background-color: orange;
+    padding: 10px;
+    text-decoration: none;
+}
+
+
+.about {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+.about p {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+
+.contact {
+    text-align: center;
+    padding: 30px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+
+footer {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
